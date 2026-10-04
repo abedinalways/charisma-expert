@@ -3,11 +3,18 @@
 import os
 import sys
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def main():
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'core.settings.development')
     try:
         from django.core.management import execute_from_command_line
+import utils.transport
+import utils.session
     except ImportError as exc:
         raise ImportError(
             "Couldn't import Django. Are you sure it's installed and "
